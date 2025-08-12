@@ -1,0 +1,659 @@
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    padding-right: 10%;
+    height: 55px;
+   
+} 
+
+
+#ch{
+    color: black;
+    font-weight: bold;
+    
+    text-decoration: none;
+    
+}
+#two{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+#main{
+    width:auto;
+    height: 500px;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Desktop-US-July.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 3%;
+    flex-direction: column;
+   
+    
+}
+h1{
+    font-size: 60px;
+    color: white;
+}
+h3{
+    color: white;
+    text-decoration:underline;
+}
+#three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   
+    
+}
+
+
+   
+    
+
+#parent{
+    display: flex;
+    overflow-x: auto;          
+    white-space: nowrap; 
+    padding-bottom: 0%;
+    padding: 3%;
+    column-gap: 20px;
+    scrollbar-width:none; 
+    max-width: 100%;
+    scroll-snap-type: x mandatory;
+
+}
+#child1{
+    width: 1000px;
+    height: 550px;
+    box-sizing: border-box;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-Y-Desktop-US.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3% 50% 3% 3% ;
+}
+#sar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+#sar-1{
+    width: 200px;
+    height: 40px;
+    background-color: rgba(79, 79, 236, 0.845);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+     cursor: pointer;
+
+}
+#sar-2{
+    width: 200px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.845);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+     cursor: pointer;
+}
+#but-0{
+     width: 220px;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+     cursor: pointer;
+}
+
+
+#but{
+    width: 220px;
+    height: 40px;
+    background-color: rgb(97, 97, 243);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+     cursor: pointer;
+}
+#child2{
+    width: 1000px;
+    height: 550px;
+    box-sizing: border-box;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-3-Desktop-US.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3% 50% 3% 3% ;   
+}
+#child3{
+    width: 1000px;
+    height: 550px;
+    box-sizing: border-box;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Cybertruck-Desktop-Dynamic-Asset.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+   padding: 3% 50% 3% 3% ;  
+}
+#child4{
+ width: 1000px;
+    height: 550px;
+    box-sizing: border-box;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-X-Desktop-US.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3% 50% 3% 3% ;  
+}
+#child5{
+     width: 1000px;
+    height: 550px;
+    box-sizing: border-box;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-S-Desktop-US.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3% 50% 3% 3% ; 
+}
+h2{
+    color: white;
+}
+#ppp{
+    padding: 3%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+#mmm{
+    width: 50%;
+    height: 200px;
+    box-sizing: border-box;
+    background-color: rgb(230, 229, 228);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+
+}
+#ten{
+    color: black;
+    font-size: 40px;
+    font-style: inherit;
+}
+#nine{
+    color: rgb(91, 89, 89);
+    text-decoration: none;
+    font-size: 20px;
+}
+#nnn{
+     width: 50%;
+    height: 200px;
+    box-sizing: border-box;
+    background-color:  rgb(230, 230, 230);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+img{
+    border-radius: 5px;
+}
+#sss{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    height: 40px;
+    background-color: white;
+    border-radius: 5px;
+     cursor: pointer;
+}
+#ee{
+    column-gap: 10px;
+    padding-left: 7%;
+}
+#pop{
+    display: flex;
+    align-items: center;
+    padding: 0% 3% 0% 3%;
+    gap: 30px;
+}
+#pop-1{
+    width: 65%;
+    height: 550px;
+    background-image:url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-3-Desktop-US.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 5px;
+    display: flex;
+    padding: 0% 0% 3% 3%;
+    justify-content:end;
+    flex-direction: column;
+    
+   
+    
+    
+}
+#pop-2{
+    width: 33%;
+    height: 550px;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Worlds-First-Autonomous-Car-Delivery-Desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;    
+    border-radius: 5px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    padding: 0% 0% 3% 3%;
+}
+#pop-20{
+    width: 170px;
+    height: 40px;
+    background-color: rgb(97, 97, 231);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+     cursor: pointer;
+}
+#all{
+    display: flex;
+    align-items: self-start;
+    
+    gap: 10px;
+}
+#all-ty{
+    width: 160px;
+    height: 40px;
+    background-color: rgb(97, 97, 243);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+     cursor: pointer;
+}
+
+#all-ly{
+    width: 160px;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+     cursor: pointer;
+
+}
+p{
+    font-size:21px;
+    color: rgb(89, 90, 91);
+}
+#phase3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4% 7% 7% 7%; 
+}
+#phase-bh{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+#ch2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+#ch-cha{
+     width: 140px;
+    height: 40px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+     cursor: pointer;
+}
+#ch-chb{
+    width: 140px;
+    height: 40px;
+    background-color: rgb(226, 223, 223);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+     cursor: pointer;
+}
+#last{
+   
+    display: flex;
+    overflow-x: auto;          
+    white-space: nowrap; 
+    padding-bottom: 0%;
+    padding: 3%;
+    column-gap: 20px;
+    scrollbar-width:none; 
+   
+    scroll-snap-type: x mandatory;
+
+}
+#last-1{
+    width: 1000px;
+    height: 550px;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Solar-Panels-Desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    padding: 0% 50% 3% 3%;
+}
+#last-ch{
+    display: flex;
+    gap: 10px;
+}
+#ch-0{
+     width: 160px;
+    height: 40px;
+    background-color: rgb(88, 110, 255);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+     cursor: pointer;
+}
+#ch-9{
+     width: 160px;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+     cursor: pointer;
+}
+#last-2{
+    width: 1000px;
+    height: 550px;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Powerwall-Desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    padding: 0% 50% 3% 3%;
+}
+#last-3{
+    width: 1000px;
+    height: 550px;
+    background-image:url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Solar-Roof-Desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    padding: 0% 50% 3% 3%;
+}
+
+#last-4{
+    width: 1000px;
+    height: 550px;
+    background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Megapack-Desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    padding: 0% 50% 3% 3%;
+}
+#grr{
+    font-size: 15px;
+
+
+}
+#grr-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 5%;
+    gap: 20px;
+}
+#qqww{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 3%;
+    
+}
+#footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(210, 210, 210);
+    position: fixed;
+
+
+}
+#foot1{
+    width: 200px;
+    height: 40px;
+    
+   
+
+}
+#foot2{
+    width: 300px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+
+}
+#map{
+    padding: 3%;
+}
+#map-lo{
+    width: 900px;
+    height: 500px;
+    border-radius: 5px;
+}
+#monday{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#car-father{
+    width: 100%;
+    height: 500px;
+    background-color: white;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    right: 30px;
+    top: 50px;
+    display: none;
+    
+}
+#car-father{
+    gap: 10%;
+}
+#boy-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#boy-2{
+    display: flex;
+    align-items: center;
+    gap: 2%;
+}
+
+#vehicle:hover>#car-father{
+    display: block;
+    width: 100%;
+    height: 500px;
+    background-color: white;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    right: 30px;
+    top: 50px;
+}
+#energy-father{
+    width: 100%;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 30px;
+    gap: 70px;
+    display: none;
+}
+#energy-child-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+#energy:hover>#energy-father{
+    display: block;
+    width: 100%;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 30px;
+    gap: 70px;
+}
+#charge-father{
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 30px;
+    gap: 30px;
+    display: none;
+}
+#charge-child-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+#charging:hover>#charge-father{
+    display: block;
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 30px;
+    gap: 30px;
+}
+#shop-father{
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    position: absolute;
+    right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: none;
+}
+#shop:hover>#shop-father{
+    display: block;
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    position: absolute;
+    right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
